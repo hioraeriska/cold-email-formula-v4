@@ -15,6 +15,7 @@ Rules: real numbers only; one pain, one proof, one ask. Pilot 20, keep subject w
 
 
 def main():
+    # Write the formula exactly as judged; keep it within the 1000-char cap.
     assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
